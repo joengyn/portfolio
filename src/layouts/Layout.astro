@@ -127,6 +127,22 @@ import MobileMenu from '../components/MobileMenu.astro';
 
       gtag('config', 'G-HWYNYW2MP3');
     </script>
+    <!-- Image protection script -->
+    <script>
+      // Prevent right-clicking images
+      document.addEventListener('contextmenu', (e) => {
+        if (e.target instanceof HTMLImageElement) {
+          e.preventDefault();
+        }
+      });
+
+      // Prevent dragging images
+      document.addEventListener('dragstart', (e) => {
+        if (e.target instanceof HTMLImageElement) {
+          e.preventDefault();
+        }
+      });
+    </script>
   </head>
   <body class='bg-white text-black dark:bg-black dark:text-white'>
     <MobileMenu />
